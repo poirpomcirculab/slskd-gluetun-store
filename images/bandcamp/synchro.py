@@ -12,7 +12,7 @@ from bandcampsync.sync import Syncer
 CONF = Path(os.environ.get("CONFIG", "/config")); DATA = Path(os.environ.get("STATE", "/data")); TRIER = Path(os.environ.get("TRIER", "/atrier"))
 COOKIE_F, IGN_F, EV_F, ST_F = CONF / "cookies.txt", DATA / "ignores.txt", DATA / "evenements.json", DATA / "etat.json"
 STAGING, TMP = DATA / "staging", DATA / "tmp"
-MAX_ALBUMS = 3            # garde-fou : au-delà, l'état est sans doute perdu -> rien n'est téléchargé
+MAX_ALBUMS = 15           # garde-fou : au-delà, l'état est sans doute perdu -> rien n'est téléchargé
 FORMAT = os.environ.get("FORMAT", "mp3-320")
 TZ = ZoneInfo("Europe/Paris")
 LOCK, EVLOCK, LOG = threading.Lock(), threading.Lock(), []
